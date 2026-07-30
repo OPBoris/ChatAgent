@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Getränkeetikette Chat</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="chat-app">
+    <header class="chat-header">
+      <h1>Getränkeetikette Assistent</h1>
+      <p>Beantworte die Fragen, um alle Daten für die Etikette zu sammeln.</p>
+    </header>
+
+    <main id="messages" class="messages" aria-live="polite"></main>
+
+    <form id="chat-form" class="chat-input" autocomplete="off">
+      <input
+        id="message-input"
+        type="text"
+        placeholder="Nachricht eingeben..."
+        aria-label="Nachricht"
+        required
+      />
+      <button type="submit" id="send-button">Senden</button>
+    </form>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
